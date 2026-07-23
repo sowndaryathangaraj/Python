@@ -1,0 +1,44 @@
+
+
+1. Write a function to **print "good mrng"**.
+
+2. Write a function that **takes a number and prints its square**.
+
+3. Write a function that **takes two numbers and returns their sum**.
+
+4. Write a function that **takes a number and checks whether it is even or odd**.
+
+5. Write a function to **find the maximum of two numbers**.
+
+6. Write a function that **prints numbers from 1 to 10**.
+
+7. Write a function that **takes a number and returns its cube**.
+
+8. Write a function that **takes a string and prints it in uppercase**.
+
+9. Write a function that **takes a number and returns its factorial**.
+
+10. Write a function that **takes a list and returns the sum of all elements**.
+
+11. Write a function that **counts the number of vowels in a string**.
+
+12. Write a function that **checks whether a number is positive, negative, or zero**.
+
+13. Write a function that **takes a number and prints its multiplication table**.
+
+14. Write a function that **reverses a string**.
+
+15. Write a function that **takes a list and returns the largest element**.
+
+16. Write a function that **checks whether a number is prime or not**.
+
+17. Write a function that **takes two numbers and returns the greater number**.
+
+18. Write a function that **counts the number of words in a sentence**.
+
+19. Write a function that **takes a list and returns only even numbers**.
+
+20. Write a function that **calculates the average of numbers in a list**.
+
+
+
